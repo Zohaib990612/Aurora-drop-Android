@@ -1,7 +1,0 @@
-{
-  "appId": "com.auroradrop.game",
-  "appName": "Aurora Drop",
-  "webDir": "www",
-  "bundledWebRuntime": false,
-  "server": { "androidScheme": "https" }
-}
